@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>AI Building Inspector: Pitch Deck</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons+Outlined" rel="stylesheet">
+</head>
+<body>
+
+    <div class="blobs-container">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+        <div class="blob blob-3"></div>
+        <div class="blob blob-4"></div>
+        <div class="blob blob-5"></div>
+    </div>
+
+    <div class="glass-card" id="card">
+        <span class="card-label">ConstellAI</span>
+        <div class="main-layout">
+            <div class="card-header">
+                <div class="close-btn" id="closeBtn">×</div>
+            </div>
+
+            <div class="top-nav">
+                <div class="nav-active-indicator"></div>
+                <button class="nav-btn active" data-tab="problem">Problem</button>
+                <button class="nav-btn" data-tab="solution">Solution</button>
+                <button class="nav-btn" data-tab="roi">ROI Calculator</button>
+                <button class="nav-btn" data-tab="roadmap">Roadmap</button>
+                <button class="nav-btn" data-tab="author">Author</button>
+                <button class="nav-btn" data-tab="invest">Invest</button>
+            </div>
+
+            <div class="content-panel">
+
+                <section id="problem" class="content-section active">
+                    <div class="grid-container">
+                        <div class="media-side">
+                            <div class="main-photo">
+                                <img src="images/problem.png" alt="Construction Site with blueprints">
+                            </div>
+                        </div>
+                        <div class="info-side">
+                            <h2>The High Cost of Hidden Flaws</h2>
+                            <p>
+                                The construction industry loses billions annually due to errors in architectural plans. <strong>Delays, budget overruns, and safety hazards</strong> are often consequences of flaws missed during manual review.
+                                <br><br>
+                                This outdated process is slow, expensive, and critically, prone to human error. Every missed detail on paper becomes a costly problem in the real world.
+                            </p>
+                        </div>
+                    </div>
+                </section>
+
+                <section id="solution" class="content-section">
+                    <div class="grid-container features-grid">
+                        <div class="info-side">
+                            <h2>Our Solution: AI-Powered Plan Analysis</h2>
+                            <ul class="features-list">
+                                <li><span class="material-icons-outlined">smart_toy</span><div><h3>Intelligent Defect Detection</h3><p>Our system uses Computer Vision and ML to scan blueprints and BIM models, identifying clashes and errors automatically.</p></div></li>
+                                <li><span class="material-icons-outlined">speed</span><div><h3>Radical Efficiency</h3><p>Reduce plan review time from weeks to hours, freeing up engineers for high-value problem-solving.</p></div></li>
+                                <li><span class="material-icons-outlined">savings</span><div><h3>Massive Cost Savings</h3><p>By catching errors before construction begins, we prevent expensive rework and save up to 15% of total project costs.</p></div></li>
+                            </ul>
+                        </div>
+                        <div class="media-side">
+                            <div class="main-photo">
+                                 <img src="images/nuda.png" alt="AI Analysis Interface">
+                                 <div class="hover-info">
+                                     This is the logo and name of our startup
+                                 </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <section id="roi" class="content-section">
+                    <div class="roi-wrapper">
+                        <h2>Calculate Your Potential Savings</h2>
+                        <p>Use the sliders to see how much our AI analysis can save your company annually.</p>
+                        <div class="calculator">
+                            <div class="calc-group">
+                                <label for="projectCost">Average Project Cost: $<span id="projectCostValue">10,000,000</span></label>
+                                <input type="range" id="projectCost" min="1000000" max="100000000" value="10000000" step="1000000">
+                            </div>
+                            <div class="calc-group">
+                                <label for="projectCount">Annual Projects: <span id="projectCountValue">5</span></label>
+                                <input type="range" id="projectCount" min="1" max="50" value="5">
+                            </div>
+                            <div class="result-box">
+                                Estimated Annual Savings
+                                <div id="annualSavings" class="savings-amount">$7,500,000</div>
+                                <small>Based on a conservative 15% cost reduction on error-related rework.</small>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <section id="roadmap" class="content-section">
+                     <div class="roadmap-wrapper">
+                        <h2>Our Vision for the Future</h2>
+                        <div class="timeline-horizontal">
+                            <div class="timeline-item">
+                                <div class="timeline-content" data-date="Q3 2026">
+                                    <h4>Seed Funding</h4>
+                                    <p>Launch with key partners to refine the product.</p>
+                                </div>
+                                <div class="timeline-marker"></div>
+                                <div class="timeline-date">Q3 2026</div>
+                            </div>
+                            <div class="timeline-item">
+                                <div class="timeline-content" data-date="Q1 2027">
+                                    <h4>Commercial Launch</h4>
+                                    <p>Full market release in North America. Scale sales team.</p>
+                                </div>
+                                <div class="timeline-marker"></div>
+                                <div class="timeline-date">Q1 2027</div>
+                            </div>
+                            <div class="timeline-item">
+                                <div class="timeline-content" data-date="Q4 2027">
+                                    <h4>Predictive Analytics</h4>
+                                    <p>Introduce AI module to predict budget & timeline risks.</p>
+                                </div>
+                                <div class="timeline-marker"></div>
+                                <div class="timeline-date">Q4 2027</div>
+                            </div>
+                            <div class="timeline-item">
+                                <div class="timeline-content" data-date="2028">
+                                    <h4>Global Expansion</h4>
+                                    <p>Adapt platform for European and Asian markets.</p>
+                                </div>
+                                <div class="timeline-marker"></div>
+                                <div class="timeline-date">2028</div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <section id="author" class="content-section">
+                    <div class="grid-container">
+                        <div class="media-side">
+                            <div class="main-photo">
+                                <img src="images/author.jpg" alt="Photo of the Author">
+                                <div class="hover-info">
+                                   You don't look at age
+                                </div>
+                            </div>
+                        </div>
+                        <div class="info-side">
+                            <h2>The Founder</h2>
+                            <p>
+                                Meet <strong>Miron Dmitriev</strong>, a young innovator and the visionary behind this project. Demonstrating a deep, practical understanding of modern AI, Miron has not only won multiple federal innovation contests like <strong>"UTI 2024"</strong> and <strong>"Vzlet"</strong>, but has also developed his own <strong>diffusion and text-generation models</strong> from the ground up.
+                                <br><br>
+                                As a distinguished finalist of the prestigious <strong>"Big Challenges"</strong> competition, his work showcases a profound dedication to pushing the boundaries of technology.
+                            </p>
+                        </div>
+                    </div>
+                </section>
+
+                <section id="invest" class="content-section">
+                    <div class="ozon-wrapper">
+                        <h2>Join Us in Building the Future</h2>
+                        <p>We are seeking <strong>$300,000</strong> in seed funding to finalize product development, launch our pilot program, and expand our engineering team. This is an opportunity to revolutionize one of the world's largest and most vital industries.</p>
+                        <div class="contact-details">
+                            <div class="contact-item">
+                                <span class="material-icons-outlined">email</span>
+                                <code>md12.44@yandex.ru</code>
+                            </div>
+                            <div class="contact-item">
+                                <span class="material-icons-outlined">telegram</span>
+                                <code>@DMiron1</code>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
